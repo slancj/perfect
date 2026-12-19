@@ -1,0 +1,1 @@
+# ARCHITECTURE — System map: `<modules, layer boundaries, data flow>` · Read on demand before changing boundaries; plain pointer from `AGENTS.md`, never auto-import so it stays out of always-on context.
